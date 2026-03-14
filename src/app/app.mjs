@@ -2,7 +2,8 @@ import express from 'express';
 import userRouter from './routes/userRouter.mjs';
 import cors from 'cors'; // 跨域？
 
-const app = express();
+// const app = express();
+const = new exppress();
 
 app.use(express.json());
 app.use(express.urlencoded({extended: false}));
